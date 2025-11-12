@@ -1,0 +1,905 @@
+Category,Dork,TLD,Type
+Power,"site:.com intext:"powered by woocommerce" intext:"ebook" inurl:checkout",com,woocommerce
+Power,"site:.com inurl:wp-content intext:"ebook" intext:"add to cart"",com,general
+Power,"site:.com intext:"woocommerce" intext:"digital book" intitle:"checkout"",com,woocommerce
+Power,"site:.com inurl:donate-now.html intext:"ebook"",com,donation
+Power,"site:.com intext:"enter card details" intext:"ebook" inurl:payment",com,payment-details
+Power,"site:.com intext:"billing information" intext:"ebook" intitle:"checkout"",com,payment-details
+Power,"site:.com intext:"secure payment" intext:"ebook" inurl:cart",com,general
+Power,"site:.com intext:"adyen checkout" intext:"ebook"",com,adyen
+Power,"site:.com intext:"proceed to payment" intext:"digital book"",com,general
+Power,"site:.com inurl:membership intext:"ebook" intitle:"subscribe"",com,subscription
+Power,"site:.com inurl:subscribe intext:"ebook" intext:"payment"",com,subscription
+Power,"site:.com intext:"instant download" intext:"ebook" intitle:"buy now"",com,general
+Power,"site:.com intext:"secure checkout" intext:"ebook" inurl:checkout",com,checkout
+Power,"site:.com intext:"card number" intext:"ebook"",com,payment-details
+Power,"site:.com intext:"cvv" intext:"ebook" inurl:payment",com,payment-details
+Power,"site:.com intext:"credit card" intext:"digital book" intitle:"checkout"",com,payment-details
+Power,"site:.ca intext:"powered by woocommerce" intext:"ebook" inurl:checkout",ca,woocommerce
+Power,"site:.ca inurl:wp-content intext:"ebook" intext:"add to cart"",ca,general
+Power,"site:.ca intext:"woocommerce" intext:"digital book" intitle:"checkout"",ca,woocommerce
+Power,"site:.ca inurl:donate-now.html intext:"ebook"",ca,donation
+Power,"site:.ca intext:"enter card details" intext:"ebook" inurl:payment",ca,payment-details
+Power,"site:.ca intext:"billing information" intext:"ebook" intitle:"checkout"",ca,payment-details
+Power,"site:.ca intext:"secure payment" intext:"ebook" inurl:cart",ca,general
+Power,"site:.ca intext:"adyen checkout" intext:"ebook"",ca,adyen
+Power,"site:.ca intext:"proceed to payment" intext:"digital book"",ca,general
+Power,"site:.ca inurl:membership intext:"ebook" intitle:"subscribe"",ca,subscription
+Power,"site:.ca inurl:subscribe intext:"ebook" intext:"payment"",ca,subscription
+Power,"site:.ca intext:"instant download" intext:"ebook" intitle:"buy now"",ca,general
+Power,"site:.ca intext:"secure checkout" intext:"ebook" inurl:checkout",ca,checkout
+Power,"site:.ca intext:"card number" intext:"ebook"",ca,payment-details
+Power,"site:.ca intext:"cvv" intext:"ebook" inurl:payment",ca,payment-details
+Power,"site:.ca intext:"credit card" intext:"digital book" intitle:"checkout"",ca,payment-details
+Power,"site:.nl intext:"powered by woocommerce" intext:"ebook" inurl:checkout",nl,woocommerce
+Power,"site:.nl inurl:wp-content intext:"ebook" intext:"add to cart"",nl,general
+Power,"site:.nl intext:"woocommerce" intext:"digital book" intitle:"checkout"",nl,woocommerce
+Power,"site:.nl inurl:donate-now.html intext:"ebook"",nl,donation
+Power,"site:.nl intext:"enter card details" intext:"ebook" inurl:payment",nl,payment-details
+Power,"site:.nl intext:"billing information" intext:"ebook" intitle:"checkout"",nl,payment-details
+Power,"site:.nl intext:"secure payment" intext:"ebook" inurl:cart",nl,general
+Power,"site:.nl intext:"adyen checkout" intext:"ebook"",nl,adyen
+Power,"site:.nl intext:"proceed to payment" intext:"digital book"",nl,general
+Power,"site:.nl inurl:membership intext:"ebook" intitle:"subscribe"",nl,subscription
+Power,"site:.nl inurl:subscribe intext:"ebook" intext:"payment"",nl,subscription
+Power,"site:.nl intext:"instant download" intext:"ebook" intitle:"buy now"",nl,general
+Power,"site:.nl intext:"secure checkout" intext:"ebook" inurl:checkout",nl,checkout
+Power,"site:.nl intext:"card number" intext:"ebook"",nl,payment-details
+Power,"site:.nl intext:"cvv" intext:"ebook" inurl:payment",nl,payment-details
+Power,"site:.nl intext:"credit card" intext:"digital book" intitle:"checkout"",nl,payment-details
+Power,"site:.uk intext:"powered by woocommerce" intext:"ebook" inurl:checkout",uk,woocommerce
+Power,"site:.uk inurl:wp-content intext:"ebook" intext:"add to cart"",uk,general
+Power,"site:.uk intext:"woocommerce" intext:"digital book" intitle:"checkout"",uk,woocommerce
+Power,"site:.uk inurl:donate-now.html intext:"ebook"",uk,donation
+Power,"site:.uk intext:"enter card details" intext:"ebook" inurl:payment",uk,payment-details
+Power,"site:.uk intext:"billing information" intext:"ebook" intitle:"checkout"",uk,payment-details
+Power,"site:.uk intext:"secure payment" intext:"ebook" inurl:cart",uk,general
+Power,"site:.uk intext:"adyen checkout" intext:"ebook"",uk,adyen
+Power,"site:.uk intext:"proceed to payment" intext:"digital book"",uk,general
+Power,"site:.uk inurl:membership intext:"ebook" intitle:"subscribe"",uk,subscription
+Power,"site:.uk inurl:subscribe intext:"ebook" intext:"payment"",uk,subscription
+Power,"site:.uk intext:"instant download" intext:"ebook" intitle:"buy now"",uk,general
+Power,"site:.uk intext:"secure checkout" intext:"ebook" inurl:checkout",uk,checkout
+Power,"site:.uk intext:"card number" intext:"ebook"",uk,payment-details
+Power,"site:.uk intext:"cvv" intext:"ebook" inurl:payment",uk,payment-details
+Power,"site:.uk intext:"credit card" intext:"digital book" intitle:"checkout"",uk,payment-details
+Power,"site:.fr intext:"powered by woocommerce" intext:"ebook" inurl:checkout",fr,woocommerce
+Power,"site:.fr inurl:wp-content intext:"ebook" intext:"add to cart"",fr,general
+Power,"site:.fr intext:"woocommerce" intext:"digital book" intitle:"checkout"",fr,woocommerce
+Power,"site:.fr inurl:donate-now.html intext:"ebook"",fr,donation
+Power,"site:.fr intext:"enter card details" intext:"ebook" inurl:payment",fr,payment-details
+Power,"site:.fr intext:"billing information" intext:"ebook" intitle:"checkout"",fr,payment-details
+Power,"site:.fr intext:"secure payment" intext:"ebook" inurl:cart",fr,general
+Power,"site:.fr intext:"adyen checkout" intext:"ebook"",fr,adyen
+Power,"site:.fr intext:"proceed to payment" intext:"digital book"",fr,general
+Power,"site:.fr inurl:membership intext:"ebook" intitle:"subscribe"",fr,subscription
+Power,"site:.fr inurl:subscribe intext:"ebook" intext:"payment"",fr,subscription
+Power,"site:.fr intext:"instant download" intext:"ebook" intitle:"buy now"",fr,general
+Power,"site:.fr intext:"secure checkout" intext:"ebook" inurl:checkout",fr,checkout
+Power,"site:.fr intext:"card number" intext:"ebook"",fr,payment-details
+Power,"site:.fr intext:"cvv" intext:"ebook" inurl:payment",fr,payment-details
+Power,"site:.fr intext:"credit card" intext:"digital book" intitle:"checkout"",fr,payment-details
+Power,"site:.de intext:"powered by woocommerce" intext:"ebook" inurl:checkout",de,woocommerce
+Power,"site:.de inurl:wp-content intext:"ebook" intext:"add to cart"",de,general
+Power,"site:.de intext:"woocommerce" intext:"digital book" intitle:"checkout"",de,woocommerce
+Power,"site:.de inurl:donate-now.html intext:"ebook"",de,donation
+Power,"site:.de intext:"enter card details" intext:"ebook" inurl:payment",de,payment-details
+Power,"site:.de intext:"billing information" intext:"ebook" intitle:"checkout"",de,payment-details
+Power,"site:.de intext:"secure payment" intext:"ebook" inurl:cart",de,general
+Power,"site:.de intext:"adyen checkout" intext:"ebook"",de,adyen
+Power,"site:.de intext:"proceed to payment" intext:"digital book"",de,general
+Power,"site:.de inurl:membership intext:"ebook" intitle:"subscribe"",de,subscription
+Power,"site:.de inurl:subscribe intext:"ebook" intext:"payment"",de,subscription
+Power,"site:.de intext:"instant download" intext:"ebook" intitle:"buy now"",de,general
+Power,"site:.de intext:"secure checkout" intext:"ebook" inurl:checkout",de,checkout
+Power,"site:.de intext:"card number" intext:"ebook"",de,payment-details
+Power,"site:.de intext:"cvv" intext:"ebook" inurl:payment",de,payment-details
+Power,"site:.de intext:"credit card" intext:"digital book" intitle:"checkout"",de,payment-details
+Power,"site:.au intext:"powered by woocommerce" intext:"ebook" inurl:checkout",au,woocommerce
+Power,"site:.au inurl:wp-content intext:"ebook" intext:"add to cart"",au,general
+Power,"site:.au intext:"woocommerce" intext:"digital book" intitle:"checkout"",au,woocommerce
+Power,"site:.au inurl:donate-now.html intext:"ebook"",au,donation
+Power,"site:.au intext:"enter card details" intext:"ebook" inurl:payment",au,payment-details
+Power,"site:.au intext:"billing information" intext:"ebook" intitle:"checkout"",au,payment-details
+Power,"site:.au intext:"secure payment" intext:"ebook" inurl:cart",au,general
+Power,"site:.au intext:"adyen checkout" intext:"ebook"",au,adyen
+Power,"site:.au intext:"proceed to payment" intext:"digital book"",au,general
+Power,"site:.au inurl:membership intext:"ebook" intitle:"subscribe"",au,subscription
+Power,"site:.au inurl:subscribe intext:"ebook" intext:"payment"",au,subscription
+Power,"site:.au intext:"instant download" intext:"ebook" intitle:"buy now"",au,general
+Power,"site:.au intext:"secure checkout" intext:"ebook" inurl:checkout",au,checkout
+Power,"site:.au intext:"card number" intext:"ebook"",au,payment-details
+Power,"site:.au intext:"cvv" intext:"ebook" inurl:payment",au,payment-details
+Power,"site:.au intext:"credit card" intext:"digital book" intitle:"checkout"",au,payment-details
+Power,"site:.in intext:"powered by woocommerce" intext:"ebook" inurl:checkout",in,woocommerce
+Power,"site:.in inurl:wp-content intext:"ebook" intext:"add to cart"",in,general
+Power,"site:.in intext:"woocommerce" intext:"digital book" intitle:"checkout"",in,woocommerce
+Power,"site:.in inurl:donate-now.html intext:"ebook"",in,donation
+Power,"site:.in intext:"enter card details" intext:"ebook" inurl:payment",in,payment-details
+Power,"site:.in intext:"billing information" intext:"ebook" intitle:"checkout"",in,payment-details
+Power,"site:.in intext:"secure payment" intext:"ebook" inurl:cart",in,general
+Power,"site:.in intext:"adyen checkout" intext:"ebook"",in,adyen
+Power,"site:.in intext:"proceed to payment" intext:"digital book"",in,general
+Power,"site:.in inurl:membership intext:"ebook" intitle:"subscribe"",in,subscription
+Power,"site:.in inurl:subscribe intext:"ebook" intext:"payment"",in,subscription
+Power,"site:.in intext:"instant download" intext:"ebook" intitle:"buy now"",in,general
+Power,"site:.in intext:"secure checkout" intext:"ebook" inurl:checkout",in,checkout
+Power,"site:.in intext:"card number" intext:"ebook"",in,payment-details
+Power,"site:.in intext:"cvv" intext:"ebook" inurl:payment",in,payment-details
+Power,"site:.in intext:"credit card" intext:"digital book" intitle:"checkout"",in,payment-details
+Power,"site:.br intext:"powered by woocommerce" intext:"ebook" inurl:checkout",br,woocommerce
+Power,"site:.br inurl:wp-content intext:"ebook" intext:"add to cart"",br,general
+Power,"site:.br intext:"woocommerce" intext:"digital book" intitle:"checkout"",br,woocommerce
+Power,"site:.br inurl:donate-now.html intext:"ebook"",br,donation
+Power,"site:.br intext:"enter card details" intext:"ebook" inurl:payment",br,payment-details
+Power,"site:.br intext:"billing information" intext:"ebook" intitle:"checkout"",br,payment-details
+Power,"site:.br intext:"secure payment" intext:"ebook" inurl:cart",br,general
+Power,"site:.br intext:"adyen checkout" intext:"ebook"",br,adyen
+Power,"site:.br intext:"proceed to payment" intext:"digital book"",br,general
+Power,"site:.br inurl:membership intext:"ebook" intitle:"subscribe"",br,subscription
+Power,"site:.br inurl:subscribe intext:"ebook" intext:"payment"",br,subscription
+Power,"site:.br intext:"instant download" intext:"ebook" intitle:"buy now"",br,general
+Power,"site:.br intext:"secure checkout" intext:"ebook" inurl:checkout",br,checkout
+Power,"site:.br intext:"card number" intext:"ebook"",br,payment-details
+Power,"site:.br intext:"cvv" intext:"ebook" inurl:payment",br,payment-details
+Power,"site:.br intext:"credit card" intext:"digital book" intitle:"checkout"",br,payment-details
+Power,"site:.es intext:"powered by woocommerce" intext:"ebook" inurl:checkout",es,woocommerce
+Power,"site:.es inurl:wp-content intext:"ebook" intext:"add to cart"",es,general
+Power,"site:.es intext:"woocommerce" intext:"digital book" intitle:"checkout"",es,woocommerce
+Power,"site:.es inurl:donate-now.html intext:"ebook"",es,donation
+Power,"site:.es intext:"enter card details" intext:"ebook" inurl:payment",es,payment-details
+Power,"site:.es intext:"billing information" intext:"ebook" intitle:"checkout"",es,payment-details
+Power,"site:.es intext:"secure payment" intext:"ebook" inurl:cart",es,general
+Power,"site:.es intext:"adyen checkout" intext:"ebook"",es,adyen
+Power,"site:.es intext:"proceed to payment" intext:"digital book"",es,general
+Power,"site:.es inurl:membership intext:"ebook" intitle:"subscribe"",es,subscription
+Power,"site:.es inurl:subscribe intext:"ebook" intext:"payment"",es,subscription
+Power,"site:.es intext:"instant download" intext:"ebook" intitle:"buy now"",es,general
+Power,"site:.es intext:"secure checkout" intext:"ebook" inurl:checkout",es,checkout
+Power,"site:.es intext:"card number" intext:"ebook"",es,payment-details
+Power,"site:.es intext:"cvv" intext:"ebook" inurl:payment",es,payment-details
+Power,"site:.es intext:"credit card" intext:"digital book" intitle:"checkout"",es,payment-details
+Power,"site:.it intext:"powered by woocommerce" intext:"ebook" inurl:checkout",it,woocommerce
+Power,"site:.it inurl:wp-content intext:"ebook" intext:"add to cart"",it,general
+Power,"site:.it intext:"woocommerce" intext:"digital book" intitle:"checkout"",it,woocommerce
+Power,"site:.it inurl:donate-now.html intext:"ebook"",it,donation
+Power,"site:.it intext:"enter card details" intext:"ebook" inurl:payment",it,payment-details
+Power,"site:.it intext:"billing information" intext:"ebook" intitle:"checkout"",it,payment-details
+Power,"site:.it intext:"secure payment" intext:"ebook" inurl:cart",it,general
+Power,"site:.it intext:"adyen checkout" intext:"ebook"",it,adyen
+Power,"site:.it intext:"proceed to payment" intext:"digital book"",it,general
+Power,"site:.it inurl:membership intext:"ebook" intitle:"subscribe"",it,subscription
+Power,"site:.it inurl:subscribe intext:"ebook" intext:"payment"",it,subscription
+Power,"site:.it intext:"instant download" intext:"ebook" intitle:"buy now"",it,general
+Power,"site:.it intext:"secure checkout" intext:"ebook" inurl:checkout",it,checkout
+Power,"site:.it intext:"card number" intext:"ebook"",it,payment-details
+Power,"site:.it intext:"cvv" intext:"ebook" inurl:payment",it,payment-details
+Power,"site:.it intext:"credit card" intext:"digital book" intitle:"checkout"",it,payment-details
+Power,"site:.ru intext:"powered by woocommerce" intext:"ebook" inurl:checkout",ru,woocommerce
+Power,"site:.ru inurl:wp-content intext:"ebook" intext:"add to cart"",ru,general
+Power,"site:.ru intext:"woocommerce" intext:"digital book" intitle:"checkout"",ru,woocommerce
+Power,"site:.ru inurl:donate-now.html intext:"ebook"",ru,donation
+Power,"site:.ru intext:"enter card details" intext:"ebook" inurl:payment",ru,payment-details
+Power,"site:.ru intext:"billing information" intext:"ebook" intitle:"checkout"",ru,payment-details
+Power,"site:.ru intext:"secure payment" intext:"ebook" inurl:cart",ru,general
+Power,"site:.ru intext:"adyen checkout" intext:"ebook"",ru,adyen
+Power,"site:.ru intext:"proceed to payment" intext:"digital book"",ru,general
+Power,"site:.ru inurl:membership intext:"ebook" intitle:"subscribe"",ru,subscription
+Power,"site:.ru inurl:subscribe intext:"ebook" intext:"payment"",ru,subscription
+Power,"site:.ru intext:"instant download" intext:"ebook" intitle:"buy now"",ru,general
+Power,"site:.ru intext:"secure checkout" intext:"ebook" inurl:checkout",ru,checkout
+Power,"site:.ru intext:"card number" intext:"ebook"",ru,payment-details
+Power,"site:.ru intext:"cvv" intext:"ebook" inurl:payment",ru,payment-details
+Power,"site:.ru intext:"credit card" intext:"digital book" intitle:"checkout"",ru,payment-details
+Power,"site:.jp intext:"powered by woocommerce" intext:"ebook" inurl:checkout",jp,woocommerce
+Power,"site:.jp inurl:wp-content intext:"ebook" intext:"add to cart"",jp,general
+Power,"site:.jp intext:"woocommerce" intext:"digital book" intitle:"checkout"",jp,woocommerce
+Power,"site:.jp inurl:donate-now.html intext:"ebook"",jp,donation
+Power,"site:.jp intext:"enter card details" intext:"ebook" inurl:payment",jp,payment-details
+Power,"site:.jp intext:"billing information" intext:"ebook" intitle:"checkout"",jp,payment-details
+Power,"site:.jp intext:"secure payment" intext:"ebook" inurl:cart",jp,general
+Power,"site:.jp intext:"adyen checkout" intext:"ebook"",jp,adyen
+Power,"site:.jp intext:"proceed to payment" intext:"digital book"",jp,general
+Power,"site:.jp inurl:membership intext:"ebook" intitle:"subscribe"",jp,subscription
+Power,"site:.jp inurl:subscribe intext:"ebook" intext:"payment"",jp,subscription
+Power,"site:.jp intext:"instant download" intext:"ebook" intitle:"buy now"",jp,general
+Power,"site:.jp intext:"secure checkout" intext:"ebook" inurl:checkout",jp,checkout
+Power,"site:.jp intext:"card number" intext:"ebook"",jp,payment-details
+Power,"site:.jp intext:"cvv" intext:"ebook" inurl:payment",jp,payment-details
+Power,"site:.jp intext:"credit card" intext:"digital book" intitle:"checkout"",jp,payment-details
+Power,"site:.cn intext:"powered by woocommerce" intext:"ebook" inurl:checkout",cn,woocommerce
+Power,"site:.cn inurl:wp-content intext:"ebook" intext:"add to cart"",cn,general
+Power,"site:.cn intext:"woocommerce" intext:"digital book" intitle:"checkout"",cn,woocommerce
+Power,"site:.cn inurl:donate-now.html intext:"ebook"",cn,donation
+Power,"site:.cn intext:"enter card details" intext:"ebook" inurl:payment",cn,payment-details
+Power,"site:.cn intext:"billing information" intext:"ebook" intitle:"checkout"",cn,payment-details
+Power,"site:.cn intext:"secure payment" intext:"ebook" inurl:cart",cn,general
+Power,"site:.cn intext:"adyen checkout" intext:"ebook"",cn,adyen
+Power,"site:.cn intext:"proceed to payment" intext:"digital book"",cn,general
+Power,"site:.cn inurl:membership intext:"ebook" intitle:"subscribe"",cn,subscription
+Power,"site:.cn inurl:subscribe intext:"ebook" intext:"payment"",cn,subscription
+Power,"site:.cn intext:"instant download" intext:"ebook" intitle:"buy now"",cn,general
+Power,"site:.cn intext:"secure checkout" intext:"ebook" inurl:checkout",cn,checkout
+Power,"site:.cn intext:"card number" intext:"ebook"",cn,payment-details
+Power,"site:.cn intext:"cvv" intext:"ebook" inurl:payment",cn,payment-details
+Power,"site:.cn intext:"credit card" intext:"digital book" intitle:"checkout"",cn,payment-details
+Power,"site:.mx intext:"powered by woocommerce" intext:"ebook" inurl:checkout",mx,woocommerce
+Power,"site:.mx inurl:wp-content intext:"ebook" intext:"add to cart"",mx,general
+Power,"site:.mx intext:"woocommerce" intext:"digital book" intitle:"checkout"",mx,woocommerce
+Power,"site:.mx inurl:donate-now.html intext:"ebook"",mx,donation
+Power,"site:.mx intext:"enter card details" intext:"ebook" inurl:payment",mx,payment-details
+Power,"site:.mx intext:"billing information" intext:"ebook" intitle:"checkout"",mx,payment-details
+Power,"site:.mx intext:"secure payment" intext:"ebook" inurl:cart",mx,general
+Power,"site:.mx intext:"adyen checkout" intext:"ebook"",mx,adyen
+Power,"site:.mx intext:"proceed to payment" intext:"digital book"",mx,general
+Power,"site:.mx inurl:membership intext:"ebook" intitle:"subscribe"",mx,subscription
+Power,"site:.mx inurl:subscribe intext:"ebook" intext:"payment"",mx,subscription
+Power,"site:.mx intext:"instant download" intext:"ebook" intitle:"buy now"",mx,general
+Power,"site:.mx intext:"secure checkout" intext:"ebook" inurl:checkout",mx,checkout
+Power,"site:.mx intext:"card number" intext:"ebook"",mx,payment-details
+Power,"site:.mx intext:"cvv" intext:"ebook" inurl:payment",mx,payment-details
+Power,"site:.mx intext:"credit card" intext:"digital book" intitle:"checkout"",mx,payment-details
+Power,"site:.se intext:"powered by woocommerce" intext:"ebook" inurl:checkout",se,woocommerce
+Power,"site:.se inurl:wp-content intext:"ebook" intext:"add to cart"",se,general
+Power,"site:.se intext:"woocommerce" intext:"digital book" intitle:"checkout"",se,woocommerce
+Power,"site:.se inurl:donate-now.html intext:"ebook"",se,donation
+Power,"site:.se intext:"enter card details" intext:"ebook" inurl:payment",se,payment-details
+Power,"site:.se intext:"billing information" intext:"ebook" intitle:"checkout"",se,payment-details
+Power,"site:.se intext:"secure payment" intext:"ebook" inurl:cart",se,general
+Power,"site:.se intext:"adyen checkout" intext:"ebook"",se,adyen
+Power,"site:.se intext:"proceed to payment" intext:"digital book"",se,general
+Power,"site:.se inurl:membership intext:"ebook" intitle:"subscribe"",se,subscription
+Power,"site:.se inurl:subscribe intext:"ebook" intext:"payment"",se,subscription
+Power,"site:.se intext:"instant download" intext:"ebook" intitle:"buy now"",se,general
+Power,"site:.se intext:"secure checkout" intext:"ebook" inurl:checkout",se,checkout
+Power,"site:.se intext:"card number" intext:"ebook"",se,payment-details
+Power,"site:.se intext:"cvv" intext:"ebook" inurl:payment",se,payment-details
+Power,"site:.se intext:"credit card" intext:"digital book" intitle:"checkout"",se,payment-details
+Power,"site:.no intext:"powered by woocommerce" intext:"ebook" inurl:checkout",no,woocommerce
+Power,"site:.no inurl:wp-content intext:"ebook" intext:"add to cart"",no,general
+Power,"site:.no intext:"woocommerce" intext:"digital book" intitle:"checkout"",no,woocommerce
+Power,"site:.no inurl:donate-now.html intext:"ebook"",no,donation
+Power,"site:.no intext:"enter card details" intext:"ebook" inurl:payment",no,payment-details
+Power,"site:.no intext:"billing information" intext:"ebook" intitle:"checkout"",no,payment-details
+Power,"site:.no intext:"secure payment" intext:"ebook" inurl:cart",no,general
+Power,"site:.no intext:"adyen checkout" intext:"ebook"",no,adyen
+Power,"site:.no intext:"proceed to payment" intext:"digital book"",no,general
+Power,"site:.no inurl:membership intext:"ebook" intitle:"subscribe"",no,subscription
+Power,"site:.no inurl:subscribe intext:"ebook" intext:"payment"",no,subscription
+Power,"site:.no intext:"instant download" intext:"ebook" intitle:"buy now"",no,general
+Power,"site:.no intext:"secure checkout" intext:"ebook" inurl:checkout",no,checkout
+Power,"site:.no intext:"card number" intext:"ebook"",no,payment-details
+Power,"site:.no intext:"cvv" intext:"ebook" inurl:payment",no,payment-details
+Power,"site:.no intext:"credit card" intext:"digital book" intitle:"checkout"",no,payment-details
+Power,"site:.dk intext:"powered by woocommerce" intext:"ebook" inurl:checkout",dk,woocommerce
+Power,"site:.dk inurl:wp-content intext:"ebook" intext:"add to cart"",dk,general
+Power,"site:.dk intext:"woocommerce" intext:"digital book" intitle:"checkout"",dk,woocommerce
+Power,"site:.dk inurl:donate-now.html intext:"ebook"",dk,donation
+Power,"site:.dk intext:"enter card details" intext:"ebook" inurl:payment",dk,payment-details
+Power,"site:.dk intext:"billing information" intext:"ebook" intitle:"checkout"",dk,payment-details
+Power,"site:.dk intext:"secure payment" intext:"ebook" inurl:cart",dk,general
+Power,"site:.dk intext:"adyen checkout" intext:"ebook"",dk,adyen
+Power,"site:.dk intext:"proceed to payment" intext:"digital book"",dk,general
+Power,"site:.dk inurl:membership intext:"ebook" intitle:"subscribe"",dk,subscription
+Power,"site:.dk inurl:subscribe intext:"ebook" intext:"payment"",dk,subscription
+Power,"site:.dk intext:"instant download" intext:"ebook" intitle:"buy now"",dk,general
+Power,"site:.dk intext:"secure checkout" intext:"ebook" inurl:checkout",dk,checkout
+Power,"site:.dk intext:"card number" intext:"ebook"",dk,payment-details
+Power,"site:.dk intext:"cvv" intext:"ebook" inurl:payment",dk,payment-details
+Power,"site:.dk intext:"credit card" intext:"digital book" intitle:"checkout"",dk,payment-details
+Power,"site:.fi intext:"powered by woocommerce" intext:"ebook" inurl:checkout",fi,woocommerce
+Power,"site:.fi inurl:wp-content intext:"ebook" intext:"add to cart"",fi,general
+Power,"site:.fi intext:"woocommerce" intext:"digital book" intitle:"checkout"",fi,woocommerce
+Power,"site:.fi inurl:donate-now.html intext:"ebook"",fi,donation
+Power,"site:.fi intext:"enter card details" intext:"ebook" inurl:payment",fi,payment-details
+Power,"site:.fi intext:"billing information" intext:"ebook" intitle:"checkout"",fi,payment-details
+Power,"site:.fi intext:"secure payment" intext:"ebook" inurl:cart",fi,general
+Power,"site:.fi intext:"adyen checkout" intext:"ebook"",fi,adyen
+Power,"site:.fi intext:"proceed to payment" intext:"digital book"",fi,general
+Power,"site:.fi inurl:membership intext:"ebook" intitle:"subscribe"",fi,subscription
+Power,"site:.fi inurl:subscribe intext:"ebook" intext:"payment"",fi,subscription
+Power,"site:.fi intext:"instant download" intext:"ebook" intitle:"buy now"",fi,general
+Power,"site:.fi intext:"secure checkout" intext:"ebook" inurl:checkout",fi,checkout
+Power,"site:.fi intext:"card number" intext:"ebook"",fi,payment-details
+Power,"site:.fi intext:"cvv" intext:"ebook" inurl:payment",fi,payment-details
+Power,"site:.fi intext:"credit card" intext:"digital book" intitle:"checkout"",fi,payment-details
+Power,"site:.pl intext:"powered by woocommerce" intext:"ebook" inurl:checkout",pl,woocommerce
+Power,"site:.pl inurl:wp-content intext:"ebook" intext:"add to cart"",pl,general
+Power,"site:.pl intext:"woocommerce" intext:"digital book" intitle:"checkout"",pl,woocommerce
+Power,"site:.pl inurl:donate-now.html intext:"ebook"",pl,donation
+Power,"site:.pl intext:"enter card details" intext:"ebook" inurl:payment",pl,payment-details
+Power,"site:.pl intext:"billing information" intext:"ebook" intitle:"checkout"",pl,payment-details
+Power,"site:.pl intext:"secure payment" intext:"ebook" inurl:cart",pl,general
+Power,"site:.pl intext:"adyen checkout" intext:"ebook"",pl,adyen
+Power,"site:.pl intext:"proceed to payment" intext:"digital book"",pl,general
+Power,"site:.pl inurl:membership intext:"ebook" intitle:"subscribe"",pl,subscription
+Power,"site:.pl inurl:subscribe intext:"ebook" intext:"payment"",pl,subscription
+Power,"site:.pl intext:"instant download" intext:"ebook" intitle:"buy now"",pl,general
+Power,"site:.pl intext:"secure checkout" intext:"ebook" inurl:checkout",pl,checkout
+Power,"site:.pl intext:"card number" intext:"ebook"",pl,payment-details
+Power,"site:.pl intext:"cvv" intext:"ebook" inurl:payment",pl,payment-details
+Power,"site:.pl intext:"credit card" intext:"digital book" intitle:"checkout"",pl,payment-details
+Power,"site:.be intext:"powered by woocommerce" intext:"ebook" inurl:checkout",be,woocommerce
+Power,"site:.be inurl:wp-content intext:"ebook" intext:"add to cart"",be,general
+Power,"site:.be intext:"woocommerce" intext:"digital book" intitle:"checkout"",be,woocommerce
+Power,"site:.be inurl:donate-now.html intext:"ebook"",be,donation
+Power,"site:.be intext:"enter card details" intext:"ebook" inurl:payment",be,payment-details
+Power,"site:.be intext:"billing information" intext:"ebook" intitle:"checkout"",be,payment-details
+Power,"site:.be intext:"secure payment" intext:"ebook" inurl:cart",be,general
+Power,"site:.be intext:"adyen checkout" intext:"ebook"",be,adyen
+Power,"site:.be intext:"proceed to payment" intext:"digital book"",be,general
+Power,"site:.be inurl:membership intext:"ebook" intitle:"subscribe"",be,subscription
+Power,"site:.be inurl:subscribe intext:"ebook" intext:"payment"",be,subscription
+Power,"site:.be intext:"instant download" intext:"ebook" intitle:"buy now"",be,general
+Power,"site:.be intext:"secure checkout" intext:"ebook" inurl:checkout",be,checkout
+Power,"site:.be intext:"card number" intext:"ebook"",be,payment-details
+Power,"site:.be intext:"cvv" intext:"ebook" inurl:payment",be,payment-details
+Power,"site:.be intext:"credit card" intext:"digital book" intitle:"checkout"",be,payment-details
+Power,"site:.ch intext:"powered by woocommerce" intext:"ebook" inurl:checkout",ch,woocommerce
+Power,"site:.ch inurl:wp-content intext:"ebook" intext:"add to cart"",ch,general
+Power,"site:.ch intext:"woocommerce" intext:"digital book" intitle:"checkout"",ch,woocommerce
+Power,"site:.ch inurl:donate-now.html intext:"ebook"",ch,donation
+Power,"site:.ch intext:"enter card details" intext:"ebook" inurl:payment",ch,payment-details
+Power,"site:.ch intext:"billing information" intext:"ebook" intitle:"checkout"",ch,payment-details
+Power,"site:.ch intext:"secure payment" intext:"ebook" inurl:cart",ch,general
+Power,"site:.ch intext:"adyen checkout" intext:"ebook"",ch,adyen
+Power,"site:.ch intext:"proceed to payment" intext:"digital book"",ch,general
+Power,"site:.ch inurl:membership intext:"ebook" intitle:"subscribe"",ch,subscription
+Power,"site:.ch inurl:subscribe intext:"ebook" intext:"payment"",ch,subscription
+Power,"site:.ch intext:"instant download" intext:"ebook" intitle:"buy now"",ch,general
+Power,"site:.ch intext:"secure checkout" intext:"ebook" inurl:checkout",ch,checkout
+Power,"site:.ch intext:"card number" intext:"ebook"",ch,payment-details
+Power,"site:.ch intext:"cvv" intext:"ebook" inurl:payment",ch,payment-details
+Power,"site:.ch intext:"credit card" intext:"digital book" intitle:"checkout"",ch,payment-details
+Power,"site:.at intext:"powered by woocommerce" intext:"ebook" inurl:checkout",at,woocommerce
+Power,"site:.at inurl:wp-content intext:"ebook" intext:"add to cart"",at,general
+Power,"site:.at intext:"woocommerce" intext:"digital book" intitle:"checkout"",at,woocommerce
+Power,"site:.at inurl:donate-now.html intext:"ebook"",at,donation
+Power,"site:.at intext:"enter card details" intext:"ebook" inurl:payment",at,payment-details
+Power,"site:.at intext:"billing information" intext:"ebook" intitle:"checkout"",at,payment-details
+Power,"site:.at intext:"secure payment" intext:"ebook" inurl:cart",at,general
+Power,"site:.at intext:"adyen checkout" intext:"ebook"",at,adyen
+Power,"site:.at intext:"proceed to payment" intext:"digital book"",at,general
+Power,"site:.at inurl:membership intext:"ebook" intitle:"subscribe"",at,subscription
+Power,"site:.at inurl:subscribe intext:"ebook" intext:"payment"",at,subscription
+Power,"site:.at intext:"instant download" intext:"ebook" intitle:"buy now"",at,general
+Power,"site:.at intext:"secure checkout" intext:"ebook" inurl:checkout",at,checkout
+Power,"site:.at intext:"card number" intext:"ebook"",at,payment-details
+Power,"site:.at intext:"cvv" intext:"ebook" inurl:payment",at,payment-details
+Power,"site:.at intext:"credit card" intext:"digital book" intitle:"checkout"",at,payment-details
+Power,"site:.ie intext:"powered by woocommerce" intext:"ebook" inurl:checkout",ie,woocommerce
+Power,"site:.ie inurl:wp-content intext:"ebook" intext:"add to cart"",ie,general
+Power,"site:.ie intext:"woocommerce" intext:"digital book" intitle:"checkout"",ie,woocommerce
+Power,"site:.ie inurl:donate-now.html intext:"ebook"",ie,donation
+Power,"site:.ie intext:"enter card details" intext:"ebook" inurl:payment",ie,payment-details
+Power,"site:.ie intext:"billing information" intext:"ebook" intitle:"checkout"",ie,payment-details
+Power,"site:.ie intext:"secure payment" intext:"ebook" inurl:cart",ie,general
+Power,"site:.ie intext:"adyen checkout" intext:"ebook"",ie,adyen
+Power,"site:.ie intext:"proceed to payment" intext:"digital book"",ie,general
+Power,"site:.ie inurl:membership intext:"ebook" intitle:"subscribe"",ie,subscription
+Power,"site:.ie inurl:subscribe intext:"ebook" intext:"payment"",ie,subscription
+Power,"site:.ie intext:"instant download" intext:"ebook" intitle:"buy now"",ie,general
+Power,"site:.ie intext:"secure checkout" intext:"ebook" inurl:checkout",ie,checkout
+Power,"site:.ie intext:"card number" intext:"ebook"",ie,payment-details
+Power,"site:.ie intext:"cvv" intext:"ebook" inurl:payment",ie,payment-details
+Power,"site:.ie intext:"credit card" intext:"digital book" intitle:"checkout"",ie,payment-details
+Power,"site:.nz intext:"powered by woocommerce" intext:"ebook" inurl:checkout",nz,woocommerce
+Power,"site:.nz inurl:wp-content intext:"ebook" intext:"add to cart"",nz,general
+Power,"site:.nz intext:"woocommerce" intext:"digital book" intitle:"checkout"",nz,woocommerce
+Power,"site:.nz inurl:donate-now.html intext:"ebook"",nz,donation
+Power,"site:.nz intext:"enter card details" intext:"ebook" inurl:payment",nz,payment-details
+Power,"site:.nz intext:"billing information" intext:"ebook" intitle:"checkout"",nz,payment-details
+Power,"site:.nz intext:"secure payment" intext:"ebook" inurl:cart",nz,general
+Power,"site:.nz intext:"adyen checkout" intext:"ebook"",nz,adyen
+Power,"site:.nz intext:"proceed to payment" intext:"digital book"",nz,general
+Power,"site:.nz inurl:membership intext:"ebook" intitle:"subscribe"",nz,subscription
+Power,"site:.nz inurl:subscribe intext:"ebook" intext:"payment"",nz,subscription
+Power,"site:.nz intext:"instant download" intext:"ebook" intitle:"buy now"",nz,general
+Power,"site:.nz intext:"secure checkout" intext:"ebook" inurl:checkout",nz,checkout
+Power,"site:.nz intext:"card number" intext:"ebook"",nz,payment-details
+Power,"site:.nz intext:"cvv" intext:"ebook" inurl:payment",nz,payment-details
+Power,"site:.nz intext:"credit card" intext:"digital book" intitle:"checkout"",nz,payment-details
+Power,"site:.sg intext:"powered by woocommerce" intext:"ebook" inurl:checkout",sg,woocommerce
+Power,"site:.sg inurl:wp-content intext:"ebook" intext:"add to cart"",sg,general
+Power,"site:.sg intext:"woocommerce" intext:"digital book" intitle:"checkout"",sg,woocommerce
+Power,"site:.sg inurl:donate-now.html intext:"ebook"",sg,donation
+Power,"site:.sg intext:"enter card details" intext:"ebook" inurl:payment",sg,payment-details
+Power,"site:.sg intext:"billing information" intext:"ebook" intitle:"checkout"",sg,payment-details
+Power,"site:.sg intext:"secure payment" intext:"ebook" inurl:cart",sg,general
+Power,"site:.sg intext:"adyen checkout" intext:"ebook"",sg,adyen
+Power,"site:.sg intext:"proceed to payment" intext:"digital book"",sg,general
+Power,"site:.sg inurl:membership intext:"ebook" intitle:"subscribe"",sg,subscription
+Power,"site:.sg inurl:subscribe intext:"ebook" intext:"payment"",sg,subscription
+Power,"site:.sg intext:"instant download" intext:"ebook" intitle:"buy now"",sg,general
+Power,"site:.sg intext:"secure checkout" intext:"ebook" inurl:checkout",sg,checkout
+Power,"site:.sg intext:"card number" intext:"ebook"",sg,payment-details
+Power,"site:.sg intext:"cvv" intext:"ebook" inurl:payment",sg,payment-details
+Power,"site:.sg intext:"credit card" intext:"digital book" intitle:"checkout"",sg,payment-details
+Power,"site:.hk intext:"powered by woocommerce" intext:"ebook" inurl:checkout",hk,woocommerce
+Power,"site:.hk inurl:wp-content intext:"ebook" intext:"add to cart"",hk,general
+Power,"site:.hk intext:"woocommerce" intext:"digital book" intitle:"checkout"",hk,woocommerce
+Power,"site:.hk inurl:donate-now.html intext:"ebook"",hk,donation
+Power,"site:.hk intext:"enter card details" intext:"ebook" inurl:payment",hk,payment-details
+Power,"site:.hk intext:"billing information" intext:"ebook" intitle:"checkout"",hk,payment-details
+Power,"site:.hk intext:"secure payment" intext:"ebook" inurl:cart",hk,general
+Power,"site:.hk intext:"adyen checkout" intext:"ebook"",hk,adyen
+Power,"site:.hk intext:"proceed to payment" intext:"digital book"",hk,general
+Power,"site:.hk inurl:membership intext:"ebook" intitle:"subscribe"",hk,subscription
+Power,"site:.hk inurl:subscribe intext:"ebook" intext:"payment"",hk,subscription
+Power,"site:.hk intext:"instant download" intext:"ebook" intitle:"buy now"",hk,general
+Power,"site:.hk intext:"secure checkout" intext:"ebook" inurl:checkout",hk,checkout
+Power,"site:.hk intext:"card number" intext:"ebook"",hk,payment-details
+Power,"site:.hk intext:"cvv" intext:"ebook" inurl:payment",hk,payment-details
+Power,"site:.hk intext:"credit card" intext:"digital book" intitle:"checkout"",hk,payment-details
+Power,"site:.za intext:"powered by woocommerce" intext:"ebook" inurl:checkout",za,woocommerce
+Power,"site:.za inurl:wp-content intext:"ebook" intext:"add to cart"",za,general
+Power,"site:.za intext:"woocommerce" intext:"digital book" intitle:"checkout"",za,woocommerce
+Power,"site:.za inurl:donate-now.html intext:"ebook"",za,donation
+Power,"site:.za intext:"enter card details" intext:"ebook" inurl:payment",za,payment-details
+Power,"site:.za intext:"billing information" intext:"ebook" intitle:"checkout"",za,payment-details
+Power,"site:.za intext:"secure payment" intext:"ebook" inurl:cart",za,general
+Power,"site:.za intext:"adyen checkout" intext:"ebook"",za,adyen
+Power,"site:.za intext:"proceed to payment" intext:"digital book"",za,general
+Power,"site:.za inurl:membership intext:"ebook" intitle:"subscribe"",za,subscription
+Power,"site:.za inurl:subscribe intext:"ebook" intext:"payment"",za,subscription
+Power,"site:.za intext:"instant download" intext:"ebook" intitle:"buy now"",za,general
+Power,"site:.za intext:"secure checkout" intext:"ebook" inurl:checkout",za,checkout
+Power,"site:.za intext:"card number" intext:"ebook"",za,payment-details
+Power,"site:.za intext:"cvv" intext:"ebook" inurl:payment",za,payment-details
+Power,"site:.za intext:"credit card" intext:"digital book" intitle:"checkout"",za,payment-details
+Power,"site:.ae intext:"powered by woocommerce" intext:"ebook" inurl:checkout",ae,woocommerce
+Power,"site:.ae inurl:wp-content intext:"ebook" intext:"add to cart"",ae,general
+Power,"site:.ae intext:"woocommerce" intext:"digital book" intitle:"checkout"",ae,woocommerce
+Power,"site:.ae inurl:donate-now.html intext:"ebook"",ae,donation
+Power,"site:.ae intext:"enter card details" intext:"ebook" inurl:payment",ae,payment-details
+Power,"site:.ae intext:"billing information" intext:"ebook" intitle:"checkout"",ae,payment-details
+Power,"site:.ae intext:"secure payment" intext:"ebook" inurl:cart",ae,general
+Power,"site:.ae intext:"adyen checkout" intext:"ebook"",ae,adyen
+Power,"site:.ae intext:"proceed to payment" intext:"digital book"",ae,general
+Power,"site:.ae inurl:membership intext:"ebook" intitle:"subscribe"",ae,subscription
+Power,"site:.ae inurl:subscribe intext:"ebook" intext:"payment"",ae,subscription
+Power,"site:.ae intext:"instant download" intext:"ebook" intitle:"buy now"",ae,general
+Power,"site:.ae intext:"secure checkout" intext:"ebook" inurl:checkout",ae,checkout
+Power,"site:.ae intext:"card number" intext:"ebook"",ae,payment-details
+Power,"site:.ae intext:"cvv" intext:"ebook" inurl:payment",ae,payment-details
+Power,"site:.ae intext:"credit card" intext:"digital book" intitle:"checkout"",ae,payment-details
+Power,"site:.sa intext:"powered by woocommerce" intext:"ebook" inurl:checkout",sa,woocommerce
+Power,"site:.sa inurl:wp-content intext:"ebook" intext:"add to cart"",sa,general
+Power,"site:.sa intext:"woocommerce" intext:"digital book" intitle:"checkout"",sa,woocommerce
+Power,"site:.sa inurl:donate-now.html intext:"ebook"",sa,donation
+Power,"site:.sa intext:"enter card details" intext:"ebook" inurl:payment",sa,payment-details
+Power,"site:.sa intext:"billing information" intext:"ebook" intitle:"checkout"",sa,payment-details
+Power,"site:.sa intext:"secure payment" intext:"ebook" inurl:cart",sa,general
+Power,"site:.sa intext:"adyen checkout" intext:"ebook"",sa,adyen
+Power,"site:.sa intext:"proceed to payment" intext:"digital book"",sa,general
+Power,"site:.sa inurl:membership intext:"ebook" intitle:"subscribe"",sa,subscription
+Power,"site:.sa inurl:subscribe intext:"ebook" intext:"payment"",sa,subscription
+Power,"site:.sa intext:"instant download" intext:"ebook" intitle:"buy now"",sa,general
+Power,"site:.sa intext:"secure checkout" intext:"ebook" inurl:checkout",sa,checkout
+Power,"site:.sa intext:"card number" intext:"ebook"",sa,payment-details
+Power,"site:.sa intext:"cvv" intext:"ebook" inurl:payment",sa,payment-details
+Power,"site:.sa intext:"credit card" intext:"digital book" intitle:"checkout"",sa,payment-details
+Power,"site:.org intext:"powered by woocommerce" intext:"ebook" inurl:checkout",org,woocommerce
+Power,"site:.org inurl:wp-content intext:"ebook" intext:"add to cart"",org,general
+Power,"site:.org intext:"woocommerce" intext:"digital book" intitle:"checkout"",org,woocommerce
+Power,"site:.org inurl:donate-now.html intext:"ebook"",org,donation
+Power,"site:.org intext:"enter card details" intext:"ebook" inurl:payment",org,payment-details
+Power,"site:.org intext:"billing information" intext:"ebook" intitle:"checkout"",org,payment-details
+Power,"site:.org intext:"secure payment" intext:"ebook" inurl:cart",org,general
+Power,"site:.org intext:"adyen checkout" intext:"ebook"",org,adyen
+Power,"site:.org intext:"proceed to payment" intext:"digital book"",org,general
+Power,"site:.org inurl:membership intext:"ebook" intitle:"subscribe"",org,subscription
+Power,"site:.org inurl:subscribe intext:"ebook" intext:"payment"",org,subscription
+Power,"site:.org intext:"instant download" intext:"ebook" intitle:"buy now"",org,general
+Power,"site:.org intext:"secure checkout" intext:"ebook" inurl:checkout",org,checkout
+Power,"site:.org intext:"card number" intext:"ebook"",org,payment-details
+Power,"site:.org intext:"cvv" intext:"ebook" inurl:payment",org,payment-details
+Power,"site:.org intext:"credit card" intext:"digital book" intitle:"checkout"",org,payment-details
+Power,"site:.net intext:"powered by woocommerce" intext:"ebook" inurl:checkout",net,woocommerce
+Power,"site:.net inurl:wp-content intext:"ebook" intext:"add to cart"",net,general
+Power,"site:.net intext:"woocommerce" intext:"digital book" intitle:"checkout"",net,woocommerce
+Power,"site:.net inurl:donate-now.html intext:"ebook"",net,donation
+Power,"site:.net intext:"enter card details" intext:"ebook" inurl:payment",net,payment-details
+Power,"site:.net intext:"billing information" intext:"ebook" intitle:"checkout"",net,payment-details
+Power,"site:.net intext:"secure payment" intext:"ebook" inurl:cart",net,general
+Power,"site:.net intext:"adyen checkout" intext:"ebook"",net,adyen
+Power,"site:.net intext:"proceed to payment" intext:"digital book"",net,general
+Power,"site:.net inurl:membership intext:"ebook" intitle:"subscribe"",net,subscription
+Power,"site:.net inurl:subscribe intext:"ebook" intext:"payment"",net,subscription
+Power,"site:.net intext:"instant download" intext:"ebook" intitle:"buy now"",net,general
+Power,"site:.net intext:"secure checkout" intext:"ebook" inurl:checkout",net,checkout
+Power,"site:.net intext:"card number" intext:"ebook"",net,payment-details
+Power,"site:.net intext:"cvv" intext:"ebook" inurl:payment",net,payment-details
+Power,"site:.net intext:"credit card" intext:"digital book" intitle:"checkout"",net,payment-details
+Power,"site:.edu intext:"powered by woocommerce" intext:"ebook" inurl:checkout",edu,woocommerce
+Power,"site:.edu inurl:wp-content intext:"ebook" intext:"add to cart"",edu,general
+Power,"site:.edu intext:"woocommerce" intext:"digital book" intitle:"checkout"",edu,woocommerce
+Power,"site:.edu inurl:donate-now.html intext:"ebook"",edu,donation
+Power,"site:.edu intext:"enter card details" intext:"ebook" inurl:payment",edu,payment-details
+Power,"site:.edu intext:"billing information" intext:"ebook" intitle:"checkout"",edu,payment-details
+Power,"site:.edu intext:"secure payment" intext:"ebook" inurl:cart",edu,general
+Power,"site:.edu intext:"adyen checkout" intext:"ebook"",edu,adyen
+Power,"site:.edu intext:"proceed to payment" intext:"digital book"",edu,general
+Power,"site:.edu inurl:membership intext:"ebook" intitle:"subscribe"",edu,subscription
+Power,"site:.edu inurl:subscribe intext:"ebook" intext:"payment"",edu,subscription
+Power,"site:.edu intext:"instant download" intext:"ebook" intitle:"buy now"",edu,general
+Power,"site:.edu intext:"secure checkout" intext:"ebook" inurl:checkout",edu,checkout
+Power,"site:.edu intext:"card number" intext:"ebook"",edu,payment-details
+Power,"site:.edu intext:"cvv" intext:"ebook" inurl:payment",edu,payment-details
+Power,"site:.edu intext:"credit card" intext:"digital book" intitle:"checkout"",edu,payment-details
+Power,"site:.gov intext:"powered by woocommerce" intext:"ebook" inurl:checkout",gov,woocommerce
+Power,"site:.gov inurl:wp-content intext:"ebook" intext:"add to cart"",gov,general
+Power,"site:.gov intext:"woocommerce" intext:"digital book" intitle:"checkout"",gov,woocommerce
+Power,"site:.gov inurl:donate-now.html intext:"ebook"",gov,donation
+Power,"site:.gov intext:"enter card details" intext:"ebook" inurl:payment",gov,payment-details
+Power,"site:.gov intext:"billing information" intext:"ebook" intitle:"checkout"",gov,payment-details
+Power,"site:.gov intext:"secure payment" intext:"ebook" inurl:cart",gov,general
+Power,"site:.gov intext:"adyen checkout" intext:"ebook"",gov,adyen
+Power,"site:.gov intext:"proceed to payment" intext:"digital book"",gov,general
+Power,"site:.gov inurl:membership intext:"ebook" intitle:"subscribe"",gov,subscription
+Power,"site:.gov inurl:subscribe intext:"ebook" intext:"payment"",gov,subscription
+Power,"site:.gov intext:"instant download" intext:"ebook" intitle:"buy now"",gov,general
+Power,"site:.gov intext:"secure checkout" intext:"ebook" inurl:checkout",gov,checkout
+Power,"site:.gov intext:"card number" intext:"ebook"",gov,payment-details
+Power,"site:.gov intext:"cvv" intext:"ebook" inurl:payment",gov,payment-details
+Power,"site:.gov intext:"credit card" intext:"digital book" intitle:"checkout"",gov,payment-details
+Power,"site:.co intext:"powered by woocommerce" intext:"ebook" inurl:checkout",co,woocommerce
+Power,"site:.co inurl:wp-content intext:"ebook" intext:"add to cart"",co,general
+Power,"site:.co intext:"woocommerce" intext:"digital book" intitle:"checkout"",co,woocommerce
+Power,"site:.co inurl:donate-now.html intext:"ebook"",co,donation
+Power,"site:.co intext:"enter card details" intext:"ebook" inurl:payment",co,payment-details
+Power,"site:.co intext:"billing information" intext:"ebook" intitle:"checkout"",co,payment-details
+Power,"site:.co intext:"secure payment" intext:"ebook" inurl:cart",co,general
+Power,"site:.co intext:"adyen checkout" intext:"ebook"",co,adyen
+Power,"site:.co intext:"proceed to payment" intext:"digital book"",co,general
+Power,"site:.co inurl:membership intext:"ebook" intitle:"subscribe"",co,subscription
+Power,"site:.co inurl:subscribe intext:"ebook" intext:"payment"",co,subscription
+Power,"site:.co intext:"instant download" intext:"ebook" intitle:"buy now"",co,general
+Power,"site:.co intext:"secure checkout" intext:"ebook" inurl:checkout",co,checkout
+Power,"site:.co intext:"card number" intext:"ebook"",co,payment-details
+Power,"site:.co intext:"cvv" intext:"ebook" inurl:payment",co,payment-details
+Power,"site:.co intext:"credit card" intext:"digital book" intitle:"checkout"",co,payment-details
+Power,"site:.io intext:"powered by woocommerce" intext:"ebook" inurl:checkout",io,woocommerce
+Power,"site:.io inurl:wp-content intext:"ebook" intext:"add to cart"",io,general
+Power,"site:.io intext:"woocommerce" intext:"digital book" intitle:"checkout"",io,woocommerce
+Power,"site:.io inurl:donate-now.html intext:"ebook"",io,donation
+Power,"site:.io intext:"enter card details" intext:"ebook" inurl:payment",io,payment-details
+Power,"site:.io intext:"billing information" intext:"ebook" intitle:"checkout"",io,payment-details
+Power,"site:.io intext:"secure payment" intext:"ebook" inurl:cart",io,general
+Power,"site:.io intext:"adyen checkout" intext:"ebook"",io,adyen
+Power,"site:.io intext:"proceed to payment" intext:"digital book"",io,general
+Power,"site:.io inurl:membership intext:"ebook" intitle:"subscribe"",io,subscription
+Power,"site:.io inurl:subscribe intext:"ebook" intext:"payment"",io,subscription
+Power,"site:.io intext:"instant download" intext:"ebook" intitle:"buy now"",io,general
+Power,"site:.io intext:"secure checkout" intext:"ebook" inurl:checkout",io,checkout
+Power,"site:.io intext:"card number" intext:"ebook"",io,payment-details
+Power,"site:.io intext:"cvv" intext:"ebook" inurl:payment",io,payment-details
+Power,"site:.io intext:"credit card" intext:"digital book" intitle:"checkout"",io,payment-details
+Power,"site:.ai intext:"powered by woocommerce" intext:"ebook" inurl:checkout",ai,woocommerce
+Power,"site:.ai inurl:wp-content intext:"ebook" intext:"add to cart"",ai,general
+Power,"site:.ai intext:"woocommerce" intext:"digital book" intitle:"checkout"",ai,woocommerce
+Power,"site:.ai inurl:donate-now.html intext:"ebook"",ai,donation
+Power,"site:.ai intext:"enter card details" intext:"ebook" inurl:payment",ai,payment-details
+Power,"site:.ai intext:"billing information" intext:"ebook" intitle:"checkout"",ai,payment-details
+Power,"site:.ai intext:"secure payment" intext:"ebook" inurl:cart",ai,general
+Power,"site:.ai intext:"adyen checkout" intext:"ebook"",ai,adyen
+Power,"site:.ai intext:"proceed to payment" intext:"digital book"",ai,general
+Power,"site:.ai inurl:membership intext:"ebook" intitle:"subscribe"",ai,subscription
+Power,"site:.ai inurl:subscribe intext:"ebook" intext:"payment"",ai,subscription
+Power,"site:.ai intext:"instant download" intext:"ebook" intitle:"buy now"",ai,general
+Power,"site:.ai intext:"secure checkout" intext:"ebook" inurl:checkout",ai,checkout
+Power,"site:.ai intext:"card number" intext:"ebook"",ai,payment-details
+Power,"site:.ai intext:"cvv" intext:"ebook" inurl:payment",ai,payment-details
+Power,"site:.ai intext:"credit card" intext:"digital book" intitle:"checkout"",ai,payment-details
+Power,"site:.app intext:"powered by woocommerce" intext:"ebook" inurl:checkout",app,woocommerce
+Power,"site:.app inurl:wp-content intext:"ebook" intext:"add to cart"",app,general
+Power,"site:.app intext:"woocommerce" intext:"digital book" intitle:"checkout"",app,woocommerce
+Power,"site:.app inurl:donate-now.html intext:"ebook"",app,donation
+Power,"site:.app intext:"enter card details" intext:"ebook" inurl:payment",app,payment-details
+Power,"site:.app intext:"billing information" intext:"ebook" intitle:"checkout"",app,payment-details
+Power,"site:.app intext:"secure payment" intext:"ebook" inurl:cart",app,general
+Power,"site:.app intext:"adyen checkout" intext:"ebook"",app,adyen
+Power,"site:.app intext:"proceed to payment" intext:"digital book"",app,general
+Power,"site:.app inurl:membership intext:"ebook" intitle:"subscribe"",app,subscription
+Power,"site:.app inurl:subscribe intext:"ebook" intext:"payment"",app,subscription
+Power,"site:.app intext:"instant download" intext:"ebook" intitle:"buy now"",app,general
+Power,"site:.app intext:"secure checkout" intext:"ebook" inurl:checkout",app,checkout
+Power,"site:.app intext:"card number" intext:"ebook"",app,payment-details
+Power,"site:.app intext:"cvv" intext:"ebook" inurl:payment",app,payment-details
+Power,"site:.app intext:"credit card" intext:"digital book" intitle:"checkout"",app,payment-details
+Power,"site:.dev intext:"powered by woocommerce" intext:"ebook" inurl:checkout",dev,woocommerce
+Power,"site:.dev inurl:wp-content intext:"ebook" intext:"add to cart"",dev,general
+Power,"site:.dev intext:"woocommerce" intext:"digital book" intitle:"checkout"",dev,woocommerce
+Power,"site:.dev inurl:donate-now.html intext:"ebook"",dev,donation
+Power,"site:.dev intext:"enter card details" intext:"ebook" inurl:payment",dev,payment-details
+Power,"site:.dev intext:"billing information" intext:"ebook" intitle:"checkout"",dev,payment-details
+Power,"site:.dev intext:"secure payment" intext:"ebook" inurl:cart",dev,general
+Power,"site:.dev intext:"adyen checkout" intext:"ebook"",dev,adyen
+Power,"site:.dev intext:"proceed to payment" intext:"digital book"",dev,general
+Power,"site:.dev inurl:membership intext:"ebook" intitle:"subscribe"",dev,subscription
+Power,"site:.dev inurl:subscribe intext:"ebook" intext:"payment"",dev,subscription
+Power,"site:.dev intext:"instant download" intext:"ebook" intitle:"buy now"",dev,general
+Power,"site:.dev intext:"secure checkout" intext:"ebook" inurl:checkout",dev,checkout
+Power,"site:.dev intext:"card number" intext:"ebook"",dev,payment-details
+Power,"site:.dev intext:"cvv" intext:"ebook" inurl:payment",dev,payment-details
+Power,"site:.dev intext:"credit card" intext:"digital book" intitle:"checkout"",dev,payment-details
+Basic,"intext:"ebook" intitle:"buy now"",all,basic
+Basic,"intext:"ebook" intitle:"add to cart"",all,basic
+Basic,"intext:"ebook" intitle:"checkout"",all,basic
+Basic,"intext:"ebook" intitle:"purchase"",all,basic
+Basic,"intext:"ebook" intitle:"buy ebook"",all,basic
+Basic,"intext:"ebook" intitle:"purchase ebook"",all,basic
+Basic,"intext:"ebook" intitle:"buy membership"",all,basic
+Basic,"intext:"ebook" intitle:"paid plan"",all,basic
+Basic,"intext:"ebook" intitle:"premium access"",all,basic
+Basic,"intext:"ebook" intitle:"instant access"",all,basic
+Basic,"intext:"e-book" intitle:"buy now"",all,basic
+Basic,"intext:"e-book" intitle:"add to cart"",all,basic
+Basic,"intext:"e-book" intitle:"checkout"",all,basic
+Basic,"intext:"e-book" intitle:"purchase"",all,basic
+Basic,"intext:"e-book" intitle:"buy ebook"",all,basic
+Basic,"intext:"e-book" intitle:"purchase ebook"",all,basic
+Basic,"intext:"e-book" intitle:"buy membership"",all,basic
+Basic,"intext:"e-book" intitle:"paid plan"",all,basic
+Basic,"intext:"e-book" intitle:"premium access"",all,basic
+Basic,"intext:"e-book" intitle:"instant access"",all,basic
+Basic,"intext:"digital book" intitle:"buy now"",all,basic
+Basic,"intext:"digital book" intitle:"add to cart"",all,basic
+Basic,"intext:"digital book" intitle:"checkout"",all,basic
+Basic,"intext:"digital book" intitle:"purchase"",all,basic
+Basic,"intext:"digital book" intitle:"buy ebook"",all,basic
+Basic,"intext:"digital book" intitle:"purchase ebook"",all,basic
+Basic,"intext:"digital book" intitle:"buy membership"",all,basic
+Basic,"intext:"digital book" intitle:"paid plan"",all,basic
+Basic,"intext:"digital book" intitle:"premium access"",all,basic
+Basic,"intext:"digital book" intitle:"instant access"",all,basic
+Basic,"intext:"PDF" intitle:"buy now"",all,basic
+Basic,"intext:"PDF" intitle:"add to cart"",all,basic
+Basic,"intext:"PDF" intitle:"checkout"",all,basic
+Basic,"intext:"PDF" intitle:"purchase"",all,basic
+Basic,"intext:"PDF" intitle:"buy ebook"",all,basic
+Basic,"intext:"PDF" intitle:"purchase ebook"",all,basic
+Basic,"intext:"PDF" intitle:"buy membership"",all,basic
+Basic,"intext:"PDF" intitle:"paid plan"",all,basic
+Basic,"intext:"PDF" intitle:"premium access"",all,basic
+Basic,"intext:"PDF" intitle:"instant access"",all,basic
+Basic,"intext:"epub" intitle:"buy now"",all,basic
+Basic,"intext:"epub" intitle:"add to cart"",all,basic
+Basic,"intext:"epub" intitle:"checkout"",all,basic
+Basic,"intext:"epub" intitle:"purchase"",all,basic
+Basic,"intext:"epub" intitle:"buy ebook"",all,basic
+Basic,"intext:"epub" intitle:"purchase ebook"",all,basic
+Basic,"intext:"epub" intitle:"buy membership"",all,basic
+Basic,"intext:"epub" intitle:"paid plan"",all,basic
+Basic,"intext:"epub" intitle:"premium access"",all,basic
+Basic,"intext:"epub" intitle:"instant access"",all,basic
+Basic,"intext:"kindle book" intitle:"buy now"",all,basic
+Basic,"intext:"kindle book" intitle:"add to cart"",all,basic
+Basic,"intext:"kindle book" intitle:"checkout"",all,basic
+Basic,"intext:"kindle book" intitle:"purchase"",all,basic
+Basic,"intext:"kindle book" intitle:"buy ebook"",all,basic
+Basic,"intext:"kindle book" intitle:"purchase ebook"",all,basic
+Basic,"intext:"kindle book" intitle:"buy membership"",all,basic
+Basic,"intext:"kindle book" intitle:"paid plan"",all,basic
+Basic,"intext:"kindle book" intitle:"premium access"",all,basic
+Basic,"intext:"kindle book" intitle:"instant access"",all,basic
+Basic,"intext:"audiobook" intitle:"buy now"",all,basic
+Basic,"intext:"audiobook" intitle:"add to cart"",all,basic
+Basic,"intext:"audiobook" intitle:"checkout"",all,basic
+Basic,"intext:"audiobook" intitle:"purchase"",all,basic
+Basic,"intext:"audiobook" intitle:"buy ebook"",all,basic
+Basic,"intext:"audiobook" intitle:"purchase ebook"",all,basic
+Basic,"intext:"audiobook" intitle:"buy membership"",all,basic
+Basic,"intext:"audiobook" intitle:"paid plan"",all,basic
+Basic,"intext:"audiobook" intitle:"premium access"",all,basic
+Basic,"intext:"audiobook" intitle:"instant access"",all,basic
+Basic,"intext:"digital download" intitle:"buy now"",all,basic
+Basic,"intext:"digital download" intitle:"add to cart"",all,basic
+Basic,"intext:"digital download" intitle:"checkout"",all,basic
+Basic,"intext:"digital download" intitle:"purchase"",all,basic
+Basic,"intext:"digital download" intitle:"buy ebook"",all,basic
+Basic,"intext:"digital download" intitle:"purchase ebook"",all,basic
+Basic,"intext:"digital download" intitle:"buy membership"",all,basic
+Basic,"intext:"digital download" intitle:"paid plan"",all,basic
+Basic,"intext:"digital download" intitle:"premium access"",all,basic
+Basic,"intext:"digital download" intitle:"instant access"",all,basic
+URL-Based,"inurl:/checkout intext:"ebook"",all,url
+URL-Based,"inurl:/checkout intext:"e-book"",all,url
+URL-Based,"inurl:/checkout intext:"digital book"",all,url
+URL-Based,"inurl:/checkout intext:"PDF"",all,url
+URL-Based,"inurl:/checkout intext:"epub"",all,url
+URL-Based,"inurl:/checkout intext:"kindle book"",all,url
+URL-Based,"inurl:/checkout intext:"audiobook"",all,url
+URL-Based,"inurl:/checkout intext:"digital download"",all,url
+URL-Based,"inurl:/cart intext:"ebook"",all,url
+URL-Based,"inurl:/cart intext:"e-book"",all,url
+URL-Based,"inurl:/cart intext:"digital book"",all,url
+URL-Based,"inurl:/cart intext:"PDF"",all,url
+URL-Based,"inurl:/cart intext:"epub"",all,url
+URL-Based,"inurl:/cart intext:"kindle book"",all,url
+URL-Based,"inurl:/cart intext:"audiobook"",all,url
+URL-Based,"inurl:/cart intext:"digital download"",all,url
+URL-Based,"inurl:/donate intext:"ebook"",all,url
+URL-Based,"inurl:/donate intext:"e-book"",all,url
+URL-Based,"inurl:/donate intext:"digital book"",all,url
+URL-Based,"inurl:/donate intext:"PDF"",all,url
+URL-Based,"inurl:/donate intext:"epub"",all,url
+URL-Based,"inurl:/donate intext:"kindle book"",all,url
+URL-Based,"inurl:/donate intext:"audiobook"",all,url
+URL-Based,"inurl:/donate intext:"digital download"",all,url
+URL-Based,"inurl:/subscribe intext:"ebook"",all,url
+URL-Based,"inurl:/subscribe intext:"e-book"",all,url
+URL-Based,"inurl:/subscribe intext:"digital book"",all,url
+URL-Based,"inurl:/subscribe intext:"PDF"",all,url
+URL-Based,"inurl:/subscribe intext:"epub"",all,url
+URL-Based,"inurl:/subscribe intext:"kindle book"",all,url
+URL-Based,"inurl:/subscribe intext:"audiobook"",all,url
+URL-Based,"inurl:/subscribe intext:"digital download"",all,url
+URL-Based,"inurl:/membership intext:"ebook"",all,url
+URL-Based,"inurl:/membership intext:"e-book"",all,url
+URL-Based,"inurl:/membership intext:"digital book"",all,url
+URL-Based,"inurl:/membership intext:"PDF"",all,url
+URL-Based,"inurl:/membership intext:"epub"",all,url
+URL-Based,"inurl:/membership intext:"kindle book"",all,url
+URL-Based,"inurl:/membership intext:"audiobook"",all,url
+URL-Based,"inurl:/membership intext:"digital download"",all,url
+URL-Based,"inurl:/payment intext:"ebook"",all,url
+URL-Based,"inurl:/payment intext:"e-book"",all,url
+URL-Based,"inurl:/payment intext:"digital book"",all,url
+URL-Based,"inurl:/payment intext:"PDF"",all,url
+URL-Based,"inurl:/payment intext:"epub"",all,url
+URL-Based,"inurl:/payment intext:"kindle book"",all,url
+URL-Based,"inurl:/payment intext:"audiobook"",all,url
+URL-Based,"inurl:/payment intext:"digital download"",all,url
+URL-Based,"inurl:/billing intext:"ebook"",all,url
+URL-Based,"inurl:/billing intext:"e-book"",all,url
+URL-Based,"inurl:/billing intext:"digital book"",all,url
+URL-Based,"inurl:/billing intext:"PDF"",all,url
+URL-Based,"inurl:/billing intext:"epub"",all,url
+URL-Based,"inurl:/billing intext:"kindle book"",all,url
+URL-Based,"inurl:/billing intext:"audiobook"",all,url
+URL-Based,"inurl:/billing intext:"digital download"",all,url
+URL-Based,"inurl:/order intext:"ebook"",all,url
+URL-Based,"inurl:/order intext:"e-book"",all,url
+URL-Based,"inurl:/order intext:"digital book"",all,url
+URL-Based,"inurl:/order intext:"PDF"",all,url
+URL-Based,"inurl:/order intext:"epub"",all,url
+URL-Based,"inurl:/order intext:"kindle book"",all,url
+URL-Based,"inurl:/order intext:"audiobook"",all,url
+URL-Based,"inurl:/order intext:"digital download"",all,url
+URL-Based,"inurl:/purchase intext:"ebook"",all,url
+URL-Based,"inurl:/purchase intext:"e-book"",all,url
+URL-Based,"inurl:/purchase intext:"digital book"",all,url
+URL-Based,"inurl:/purchase intext:"PDF"",all,url
+URL-Based,"inurl:/purchase intext:"epub"",all,url
+URL-Based,"inurl:/purchase intext:"kindle book"",all,url
+URL-Based,"inurl:/purchase intext:"audiobook"",all,url
+URL-Based,"inurl:/purchase intext:"digital download"",all,url
+URL-Based,"inurl:donate-now.html intext:"ebook"",all,url
+URL-Based,"inurl:donate-now.html intext:"e-book"",all,url
+URL-Based,"inurl:donate-now.html intext:"digital book"",all,url
+URL-Based,"inurl:donate-now.html intext:"PDF"",all,url
+URL-Based,"inurl:donate-now.html intext:"epub"",all,url
+URL-Based,"inurl:donate-now.html intext:"kindle book"",all,url
+URL-Based,"inurl:donate-now.html intext:"audiobook"",all,url
+URL-Based,"inurl:donate-now.html intext:"digital download"",all,url
+URL-Based,"inurl:checkout.html intext:"ebook"",all,url
+URL-Based,"inurl:checkout.html intext:"e-book"",all,url
+URL-Based,"inurl:checkout.html intext:"digital book"",all,url
+URL-Based,"inurl:checkout.html intext:"PDF"",all,url
+URL-Based,"inurl:checkout.html intext:"epub"",all,url
+URL-Based,"inurl:checkout.html intext:"kindle book"",all,url
+URL-Based,"inurl:checkout.html intext:"audiobook"",all,url
+URL-Based,"inurl:checkout.html intext:"digital download"",all,url
+URL-Based,"inurl:payment.html intext:"ebook"",all,url
+URL-Based,"inurl:payment.html intext:"e-book"",all,url
+URL-Based,"inurl:payment.html intext:"digital book"",all,url
+URL-Based,"inurl:payment.html intext:"PDF"",all,url
+URL-Based,"inurl:payment.html intext:"epub"",all,url
+URL-Based,"inurl:payment.html intext:"kindle book"",all,url
+URL-Based,"inurl:payment.html intext:"audiobook"",all,url
+URL-Based,"inurl:payment.html intext:"digital download"",all,url
+URL-Based,"inurl:/wc-checkout intext:"ebook"",all,url
+URL-Based,"inurl:/wc-checkout intext:"e-book"",all,url
+URL-Based,"inurl:/wc-checkout intext:"digital book"",all,url
+URL-Based,"inurl:/wc-checkout intext:"PDF"",all,url
+Payment-System,"intext:"powered by woocommerce" intext:"ebook"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"ebook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"e-book"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"e-book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"digital book"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"digital book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"PDF"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"PDF" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"epub"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"epub" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"kindle book"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"kindle book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"audiobook"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"audiobook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"digital download"",all,payment-system
+Payment-System,"intext:"powered by woocommerce" intext:"digital download" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"ebook"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"ebook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"e-book"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"e-book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"digital book"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"digital book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"PDF"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"PDF" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"epub"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"epub" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"kindle book"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"kindle book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"audiobook"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"audiobook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"digital download"",all,payment-system
+Payment-System,"intext:"woocommerce" intext:"digital download" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"ebook"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"ebook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"e-book"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"e-book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"digital book"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"digital book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"PDF"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"PDF" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"epub"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"epub" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"kindle book"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"kindle book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"audiobook"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"audiobook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"digital download"",all,payment-system
+Payment-System,"intext:"stripe checkout" intext:"digital download" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"ebook"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"ebook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"e-book"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"e-book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"digital book"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"digital book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"PDF"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"PDF" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"epub"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"epub" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"kindle book"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"kindle book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"audiobook"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"audiobook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"digital download"",all,payment-system
+Payment-System,"intext:"paypal checkout" intext:"digital download" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"ebook"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"ebook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"e-book"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"e-book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"digital book"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"digital book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"PDF"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"PDF" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"epub"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"epub" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"kindle book"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"kindle book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"audiobook"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"audiobook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"digital download"",all,payment-system
+Payment-System,"intext:"adyen checkout" intext:"digital download" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"ebook"",all,payment-system
+Payment-System,"intext:"square payment" intext:"ebook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"e-book"",all,payment-system
+Payment-System,"intext:"square payment" intext:"e-book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"digital book"",all,payment-system
+Payment-System,"intext:"square payment" intext:"digital book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"PDF"",all,payment-system
+Payment-System,"intext:"square payment" intext:"PDF" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"epub"",all,payment-system
+Payment-System,"intext:"square payment" intext:"epub" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"kindle book"",all,payment-system
+Payment-System,"intext:"square payment" intext:"kindle book" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"audiobook"",all,payment-system
+Payment-System,"intext:"square payment" intext:"audiobook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"square payment" intext:"digital download"",all,payment-system
+Payment-System,"intext:"square payment" intext:"digital download" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"authorize.net" intext:"ebook"",all,payment-system
+Payment-System,"intext:"authorize.net" intext:"ebook" intitle:"checkout"",all,payment-system
+Payment-System,"intext:"authorize.net" intext:"e-book"",all,payment-system
+Payment-System,"intext:"authorize.net" intext:"e-book" intitle:"checkout"",all,payment-system

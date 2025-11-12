@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Dork Generator - Ebook Payment Pages</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+        .content {
+            padding: 30px;
+        }
+        .category {
+            margin-bottom: 40px;
+        }
+        .category h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        .dork-list {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .dork-item {
+            background: white;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            word-break: break-all;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .copy-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.8em;
+            margin-left: 10px;
+            flex-shrink: 0;
+        }
+        .copy-btn:hover {
+            background: #764ba2;
+        }
+        .tld-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .tld-badge {
+            background: #667eea;
+            color: white;
+            padding: 8px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .search-box {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        .search-box input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #667eea;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔍 Google Dork Generator</h1>
+            <p>Advanced Search Queries for Ebook Payment Pages</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">624</div>
+                <div class="stat-label">Power Dorks</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">584</div>
+                <div class="stat-label">Base Dorks</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">39</div>
+                <div class="stat-label">TLDs Covered</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">1208</div>
+                <div class="stat-label">Total Queries</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="warning">
+                <strong>⚠️ Ethical Use Only:</strong> These dorks are for security research, penetration testing with permission, and educational purposes only. Unauthorized access or exploitation is illegal.
+            </div>
+            
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search dorks..." onkeyup="filterDorks()">
+            </div>
+            
+            <div class="category">
+                <h2>🎯 Power Dorks (Most Effective)</h2>
+                <div class="dork-list" id="power-dorks">
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"powered by woocommerce" intext:"ebook" inurl:checkout</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"powered by woocommerce" intext:"ebook" inurl:checkout')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com inurl:wp-content intext:"ebook" intext:"add to cart"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com inurl:wp-content intext:"ebook" intext:"add to cart"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"woocommerce" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"woocommerce" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com inurl:donate-now.html intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com inurl:donate-now.html intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"enter card details" intext:"ebook" inurl:payment</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"enter card details" intext:"ebook" inurl:payment')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"billing information" intext:"ebook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"billing information" intext:"ebook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"secure payment" intext:"ebook" inurl:cart</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"secure payment" intext:"ebook" inurl:cart')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"adyen checkout" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"adyen checkout" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"proceed to payment" intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"proceed to payment" intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com inurl:membership intext:"ebook" intitle:"subscribe"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com inurl:membership intext:"ebook" intitle:"subscribe"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com inurl:subscribe intext:"ebook" intext:"payment"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com inurl:subscribe intext:"ebook" intext:"payment"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"instant download" intext:"ebook" intitle:"buy now"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"instant download" intext:"ebook" intitle:"buy now"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"secure checkout" intext:"ebook" inurl:checkout</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"secure checkout" intext:"ebook" inurl:checkout')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"card number" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"card number" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"cvv" intext:"ebook" inurl:payment</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"cvv" intext:"ebook" inurl:payment')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.com intext:"credit card" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.com intext:"credit card" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"powered by woocommerce" intext:"ebook" inurl:checkout</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"powered by woocommerce" intext:"ebook" inurl:checkout')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca inurl:wp-content intext:"ebook" intext:"add to cart"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca inurl:wp-content intext:"ebook" intext:"add to cart"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"woocommerce" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"woocommerce" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca inurl:donate-now.html intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca inurl:donate-now.html intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"enter card details" intext:"ebook" inurl:payment</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"enter card details" intext:"ebook" inurl:payment')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"billing information" intext:"ebook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"billing information" intext:"ebook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"secure payment" intext:"ebook" inurl:cart</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"secure payment" intext:"ebook" inurl:cart')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"adyen checkout" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"adyen checkout" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"proceed to payment" intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"proceed to payment" intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca inurl:membership intext:"ebook" intitle:"subscribe"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca inurl:membership intext:"ebook" intitle:"subscribe"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca inurl:subscribe intext:"ebook" intext:"payment"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca inurl:subscribe intext:"ebook" intext:"payment"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"instant download" intext:"ebook" intitle:"buy now"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"instant download" intext:"ebook" intitle:"buy now"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"secure checkout" intext:"ebook" inurl:checkout</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"secure checkout" intext:"ebook" inurl:checkout')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"card number" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"card number" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"cvv" intext:"ebook" inurl:payment</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"cvv" intext:"ebook" inurl:payment')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.ca intext:"credit card" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.ca intext:"credit card" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"powered by woocommerce" intext:"ebook" inurl:checkout</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"powered by woocommerce" intext:"ebook" inurl:checkout')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl inurl:wp-content intext:"ebook" intext:"add to cart"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl inurl:wp-content intext:"ebook" intext:"add to cart"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"woocommerce" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"woocommerce" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl inurl:donate-now.html intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl inurl:donate-now.html intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"enter card details" intext:"ebook" inurl:payment</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"enter card details" intext:"ebook" inurl:payment')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"billing information" intext:"ebook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"billing information" intext:"ebook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"secure payment" intext:"ebook" inurl:cart</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"secure payment" intext:"ebook" inurl:cart')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"adyen checkout" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"adyen checkout" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"proceed to payment" intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"proceed to payment" intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl inurl:membership intext:"ebook" intitle:"subscribe"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl inurl:membership intext:"ebook" intitle:"subscribe"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl inurl:subscribe intext:"ebook" intext:"payment"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl inurl:subscribe intext:"ebook" intext:"payment"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"instant download" intext:"ebook" intitle:"buy now"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"instant download" intext:"ebook" intitle:"buy now"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"secure checkout" intext:"ebook" inurl:checkout</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"secure checkout" intext:"ebook" inurl:checkout')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"card number" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"card number" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"cvv" intext:"ebook" inurl:payment</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"cvv" intext:"ebook" inurl:payment')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.nl intext:"credit card" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.nl intext:"credit card" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.uk intext:"powered by woocommerce" intext:"ebook" inurl:checkout</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.uk intext:"powered by woocommerce" intext:"ebook" inurl:checkout')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>site:.uk inurl:wp-content intext:"ebook" intext:"add to cart"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('site:.uk inurl:wp-content intext:"ebook" intext:"add to cart"')">Copy</button>
+                        </div>
+                    
+                </div>
+            </div>
+            
+            <div class="category">
+                <h2>📝 Basic Dorks</h2>
+                <div class="dork-list">
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"buy now"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"buy now"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"add to cart"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"add to cart"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"purchase"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"purchase"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"buy ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"buy ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"purchase ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"purchase ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"buy membership"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"buy membership"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"paid plan"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"paid plan"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"premium access"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"premium access"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"ebook" intitle:"instant access"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"ebook" intitle:"instant access"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"buy now"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"buy now"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"add to cart"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"add to cart"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"purchase"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"purchase"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"buy ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"buy ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"purchase ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"purchase ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"buy membership"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"buy membership"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"paid plan"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"paid plan"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"premium access"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"premium access"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"e-book" intitle:"instant access"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"e-book" intitle:"instant access"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"buy now"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"buy now"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"add to cart"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"add to cart"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"purchase"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"purchase"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"buy ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"buy ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"purchase ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"purchase ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"buy membership"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"buy membership"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"paid plan"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"paid plan"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"premium access"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"premium access"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"digital book" intitle:"instant access"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"digital book" intitle:"instant access"')">Copy</button>
+                        </div>
+                    
+                </div>
+            </div>
+            
+            <div class="category">
+                <h2>🔗 URL-Based Dorks</h2>
+                <div class="dork-list">
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"e-book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"e-book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"PDF"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"PDF"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"epub"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"epub"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"kindle book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"kindle book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"audiobook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"audiobook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/checkout intext:"digital download"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/checkout intext:"digital download"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"e-book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"e-book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"PDF"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"PDF"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"epub"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"epub"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"kindle book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"kindle book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"audiobook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"audiobook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/cart intext:"digital download"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/cart intext:"digital download"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"e-book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"e-book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"PDF"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"PDF"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"epub"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"epub"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"kindle book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"kindle book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"audiobook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"audiobook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/donate intext:"digital download"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/donate intext:"digital download"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/subscribe intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/subscribe intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/subscribe intext:"e-book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/subscribe intext:"e-book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/subscribe intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/subscribe intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/subscribe intext:"PDF"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/subscribe intext:"PDF"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/subscribe intext:"epub"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/subscribe intext:"epub"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>inurl:/subscribe intext:"kindle book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('inurl:/subscribe intext:"kindle book"')">Copy</button>
+                        </div>
+                    
+                </div>
+            </div>
+            
+            <div class="category">
+                <h2>💳 Payment System Dorks</h2>
+                <div class="dork-list">
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"ebook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"ebook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"e-book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"e-book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"e-book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"e-book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"PDF"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"PDF"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"PDF" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"PDF" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"epub"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"epub"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"epub" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"epub" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"kindle book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"kindle book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"kindle book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"kindle book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"audiobook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"audiobook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"audiobook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"audiobook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"digital download"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"digital download"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"powered by woocommerce" intext:"digital download" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"powered by woocommerce" intext:"digital download" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"ebook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"ebook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"ebook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"ebook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"e-book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"e-book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"e-book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"e-book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"digital book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"digital book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"digital book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"digital book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"PDF"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"PDF"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"PDF" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"PDF" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"epub"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"epub"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"epub" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"epub" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"kindle book"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"kindle book"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"kindle book" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"kindle book" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"audiobook"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"audiobook"')">Copy</button>
+                        </div>
+                    
+                        <div class="dork-item">
+                            <span>intext:"woocommerce" intext:"audiobook" intitle:"checkout"</span>
+                            <button class="copy-btn" onclick="copyToClipboard('intext:"woocommerce" intext:"audiobook" intitle:"checkout"')">Copy</button>
+                        </div>
+                    
+                </div>
+            </div>
+            
+            <div class="category">
+                <h2>🌐 Supported TLDs</h2>
+                <div class="tld-grid">
+                    <div class="tld-badge">.com</div><div class="tld-badge">.ca</div><div class="tld-badge">.nl</div><div class="tld-badge">.uk</div><div class="tld-badge">.fr</div><div class="tld-badge">.de</div><div class="tld-badge">.au</div><div class="tld-badge">.in</div><div class="tld-badge">.br</div><div class="tld-badge">.es</div><div class="tld-badge">.it</div><div class="tld-badge">.ru</div><div class="tld-badge">.jp</div><div class="tld-badge">.cn</div><div class="tld-badge">.mx</div><div class="tld-badge">.se</div><div class="tld-badge">.no</div><div class="tld-badge">.dk</div><div class="tld-badge">.fi</div><div class="tld-badge">.pl</div><div class="tld-badge">.be</div><div class="tld-badge">.ch</div><div class="tld-badge">.at</div><div class="tld-badge">.ie</div><div class="tld-badge">.nz</div><div class="tld-badge">.sg</div><div class="tld-badge">.hk</div><div class="tld-badge">.za</div><div class="tld-badge">.ae</div><div class="tld-badge">.sa</div><div class="tld-badge">.org</div><div class="tld-badge">.net</div><div class="tld-badge">.edu</div><div class="tld-badge">.gov</div><div class="tld-badge">.co</div><div class="tld-badge">.io</div><div class="tld-badge">.ai</div><div class="tld-badge">.app</div><div class="tld-badge">.dev</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Dork copied to clipboard!');
+            });
+        }
+        
+        function filterDorks() {
+            const input = document.getElementById('searchInput');
+            const filter = input.value.toLowerCase();
+            const dorkLists = document.querySelectorAll('.dork-list');
+            
+            dorkLists.forEach(list => {
+                const items = list.getElementsByClassName('dork-item');
+                Array.from(items).forEach(item => {
+                    const text = item.textContent || item.innerText;
+                    if (text.toLowerCase().indexOf(filter) > -1) {
+                        item.style.display = '';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║              🔍 ADVANCED GOOGLE DORK GENERATOR FOR EBOOK PAYMENTS 🔍         ║
+║                                                                              ║
+║                          Successfully Generated!                             ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                              📊 STATISTICS                                   │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   ✓ Power Dorks Generated:        624                                       │
+│   ✓ Total Base Dorks:             23,360                                    │
+│   ✓ TLDs Covered:                 39                                         │
+│   ✓ Payment Systems:              10                                         │
+│   ✓ URL Patterns:                 19                                         │
+│   ✓ Text Patterns:                20                                         │
+│   ✓ Ebook Keywords:               8                                          │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                           📁 FILES GENERATED                                 │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   1. power-dorks.txt              (38 KB)  - 624 most effective dorks       │
+│   2. all-dorks.txt                (1.2 MB) - 23,360 comprehensive dorks     │
+│   3. categorized-dorks.json       (76 KB)  - Organized JSON export          │
+│   4. dork-report.html             (55 KB)  - Interactive web interface      │
+│   5. dorks-export.csv             (70 KB)  - CSV for spreadsheet import     │
+│   6. README.md                    (5.8 KB) - Complete documentation         │
+│   7. QUICK-REFERENCE.md           (8.4 KB) - Top 100 dorks reference        │
+│   8. SUMMARY.md                   (9.4 KB) - Detailed summary               │
+│   9. dork-generator.js            (17 KB)  - Main generator script          │
+│  10. export-csv.js                (1.7 KB) - CSV export script              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                          🚀 QUICK START GUIDE                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   STEP 1: View Interactive Report                                           │
+│   ────────────────────────────────                                           │
+│   Open dork-report.html in your browser for the best experience             │
+│                                                                              │
+│   STEP 2: Use Power Dorks (Recommended)                                     │
+│   ────────────────────────────────────────                                   │
+│   cat power-dorks.txt | head -20                                             │
+│                                                                              │
+│   STEP 3: Quick Reference                                                   │
+│   ──────────────────────                                                     │
+│   cat QUICK-REFERENCE.md                                                     │
+│                                                                              │
+│   STEP 4: Copy & Search                                                     │
+│   ───────────────────────                                                    │
+│   1. Pick a dork from any file                                              │
+│   2. Copy it                                                                 │
+│   3. Paste into Google search                                               │
+│   4. Review results                                                          │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                        🎯 TOP 10 POWER DORKS                                 │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  1. site:.com intext:"powered by woocommerce" intext:"ebook" inurl:checkout │
+│                                                                              │
+│  2. site:.com inurl:wp-content intext:"ebook" intext:"add to cart"          │
+│                                                                              │
+│  3. site:.com intext:"enter card details" intext:"ebook" inurl:payment      │
+│                                                                              │
+│  4. site:.com intext:"billing information" intext:"ebook" intitle:"checkout"│
+│                                                                              │
+│  5. site:.com intext:"adyen checkout" intext:"ebook"                        │
+│                                                                              │
+│  6. site:.com intext:"secure payment" intext:"ebook" inurl:cart             │
+│                                                                              │
+│  7. site:.com intext:"card number" intext:"ebook"                           │
+│                                                                              │
+│  8. site:.com intext:"cvv" intext:"ebook" inurl:payment                     │
+│                                                                              │
+│  9. site:.com intext:"instant download" intext:"ebook" intitle:"buy now"    │
+│                                                                              │
+│ 10. site:.com inurl:donate-now.html intext:"ebook"                          │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         🌐 SUPPORTED TLDs (39)                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  .com  .ca   .nl   .uk   .fr   .de   .au   .in   .br   .es                 │
+│  .it   .ru   .jp   .cn   .mx   .se   .no   .dk   .fi   .pl                 │
+│  .be   .ch   .at   .ie   .nz   .sg   .hk   .za   .ae   .sa                 │
+│  .org  .net  .edu  .gov  .co   .io   .ai   .app  .dev                       │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                      💳 PAYMENT SYSTEMS TARGETED                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  ✓ WooCommerce        ✓ Stripe           ✓ PayPal                           │
+│  ✓ Adyen              ✓ Square           ✓ Authorize.net                    │
+│  ✓ Braintree          ✓ 2Checkout        ✓ Mollie                           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         ⚠️  IMPORTANT WARNING ⚠️                             │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  These dorks are POWERFUL tools. Use them RESPONSIBLY and ETHICALLY.        │
+│                                                                              │
+│  ✅ ALLOWED:                          ❌ PROHIBITED:                         │
+│     • Security research (authorized)     • Unauthorized access              │
+│     • Penetration testing (permitted)    • Data theft                       │
+│     • Bug bounty programs                • Exploitation                     │
+│     • Educational purposes               • Illegal activities               │
+│     • Responsible disclosure             • Terms of service violations      │
+│                                                                              │
+│  Unauthorized access to computer systems is ILLEGAL.                        │
+│  You are ACCOUNTABLE for your actions.                                      │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                           💡 PRO TIPS                                        │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  1. Start with power-dorks.txt for best results                             │
+│  2. Use TLD-specific dorks for regional targeting                           │
+│  3. Combine with Google's time filters for recent results                   │
+│  4. Try variations: "ebook" → "e-book" → "digital book" → "PDF"             │
+│  5. Stack operators for more specific results                               │
+│  6. Check subdomains: site:shop.example.com                                 │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                        🔧 CUSTOMIZATION                                      │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  Want to add more TLDs, payment systems, or patterns?                       │
+│                                                                              │
+│  1. Edit dork-generator.js                                                  │
+│  2. Modify the arrays (tlds, paymentSystems, urlPatterns, etc.)             │
+│  3. Run: node dork-generator.js                                             │
+│  4. New dorks will be generated instantly!                                  │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         📚 DOCUMENTATION                                     │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  • README.md           - Complete usage guide and documentation             │
+│  • QUICK-REFERENCE.md  - Top 100 dorks for quick copy-paste                 │
+│  • SUMMARY.md          - Detailed summary and statistics                    │
+│  • dork-report.html    - Interactive web interface (RECOMMENDED)            │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                         🎓 LEARNING RESOURCES                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  Google Search Operators:                                                   │
+│  • site:     - Limit to specific domain/TLD                                 │
+│  • intext:   - Search within page text                                      │
+│  • intitle:  - Search within page title                                     │
+│  • inurl:    - Search within URL                                            │
+│  • filetype: - Search for specific file types                               │
+│                                                                              │
+│  Combine them for powerful searches!                                        │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                      🤝 RESPONSIBLE DISCLOSURE                               │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│  If you find vulnerabilities using these dorks:                             │
+│                                                                              │
+│  1. Do NOT exploit the vulnerability                                        │
+│  2. Document the issue professionally                                       │
+│  3. Contact the site owner privately                                        │
+│  4. Give them time to fix it (90 days standard)                             │
+│  5. Report through proper channels (HackerOne, Bugcrowd, etc.)              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                         ✨ HAPPY (ETHICAL) HUNTING! ✨                       ║
+║                                                                              ║
+║                  Use these tools wisely and responsibly.                     ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Generated by Advanced Google Dork Generator v1.0
+For educational and authorized security research only
+
